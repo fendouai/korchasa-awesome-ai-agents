@@ -497,6 +497,8 @@ Table of Contents:
 - [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) (8220 Python) - ShortGPT is an AI-powered framework that automates video content creation and editing for platforms like YouTube Shorts and TikTok, supporting multi-language voiceovers and automated footage sourcing.
 - [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) (23583 TypeScript) - A Claude Code / Codex skill that turns a product's real screenshots and copy into a storyboarded, beat-synced promotional video rendered with Remotion, with no video-generation model involved.
 
+
+- [fendouai/ViralForge](https://github.com/fendouai/ViralForge) - Local short-video structure analysis and editable VFML project exports through CLI and MCP.
 ## Task Automation & Workflow Orchestration
 
 ### Job Automation Tools
