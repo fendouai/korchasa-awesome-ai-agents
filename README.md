@@ -644,6 +644,8 @@ Table of Contents:
 - [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) (81260 Jupyter Notebook) - AI Agents for Beginners is a Microsoft educational course with 10 lessons teaching the fundamentals and practical skills to build AI agents using Azure AI and GitHub models, supported by multi-language resources and community engagement.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) (81182 Python) - This repository offers a comprehensive, hands-on curriculum (503 lessons across 20 phases) for building AI systems from scratch, covering math to autonomous agents, using Python, TypeScript, Rust, ...
 
+
+- [molly554/whiteboard-ai-tutor](https://github.com/molly554/whiteboard-ai-tutor) - Structured whiteboard drawing instructions, recorded lesson playback, and model-comparison benchmarks; new lessons require API keys.
 ## Gaming & Simulation Agents
 
 ### Generative Agents Simulation
